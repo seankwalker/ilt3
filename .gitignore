@@ -1,0 +1,11 @@
+# Personal roadmap and local experiments
+/.local/
+
+# SwiftPM and local app bundles
+/.build/
+/.swiftpm/xcode/
+/build/
+/DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
